@@ -407,6 +407,16 @@
             "images": 6,
             "forms": 0,
             "annotations": {}
+        },
+        {
+            "path": "033-brotli-predictors/brotli-predictors.pdf",
+            "producer": null,
+            "creation_date": null,
+            "encrypted": false,
+            "pages": 1,
+            "images": 2,
+            "forms": 0,
+            "annotations": {}
         }
     ]
 }
