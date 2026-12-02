@@ -429,6 +429,18 @@
             "annotations": {
                 "Widget": 158
             }
+        },
+        {
+            "path": "035-text-field-appearances/text-field-appearances.pdf",
+            "producer": null,
+            "creation_date": null,
+            "encrypted": false,
+            "pages": 3,
+            "images": 0,
+            "forms": 1,
+            "annotations": {
+                "Widget": 21
+            }
         }
     ]
 }
